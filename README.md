@@ -37,18 +37,11 @@ This section also serves as **Task 1 (Setup and Inspection)** in our participant
 
 ---
 
-## 🧪 User Study Walkthrough (Tasks 1–3)
+## Understanding Fingerprints
 
-### Task 1: Setup & Inspection
-1. Click the **PrintShield** icon in your toolbar to open the dashboard popup.
-2. Click the **Test Lab** button in the top-right of the popup to launch the interactive study sandbox (`sandbox/test-lab.html`).
-3. The Test Lab runs every test when it opens (click **Run all tests again** to repeat them). Re-open the PrintShield popup to see which details the page checked.
-4. On first use, the popup shows a short **"What is browser fingerprinting?"** introduction. The **?** button in the header reopens it.
-
-### Task 2: Understanding Fingerprints
 1. Inside the PrintShield popup, inspect the list **"What websites can learn about you"**. Each item has a plain-language name, with the technical name under **Technical details**:
 
-   | Popup name (technical vector) | Weight | What it covers (amiunique.org attributes) |
+   | Popup name (technical vector) | Weight | What it covers |
    |---|---|---|
    | **Hidden drawing test** (Canvas) *(High risk)* | 15% | Canvas hash, OffscreenCanvas |
    | **Browser & device details** (User agent) *(High risk)* | 12% | User agent, platform, CPU cores, device memory, languages, Client Hints, plugins, Do Not Track (navigator property list: detection and education only) |
@@ -63,14 +56,7 @@ This section also serves as **Task 1 (Setup and Inspection)** in our participant
    | **Keyboard, camera & mic** | 5% | Keyboard layout, media device counts, permission probing (detection only) |
 
 2. Click **"Learn more ▼"** on any item to read what sites can learn, why it can identify you, what PrintShield does, its side effects and **what it can't hide**. Test-site statistics and the browser features the page used are under **Technical details**.
-3. Open **"For testers: reading amiunique.org and Cover Your Tracks results"** in the popup to learn why randomized values show as "unique" and why brand-new browser versions look rare on amiunique.org.
-4. The **What this page checked, live** feed and the toolbar badge show each fingerprint read as it happens, including reads from embedded third-party frames.
-
-### Task 3: Mitigation Testing
-1. Turn on individual switches, or click **Turn on protection** to turn them all on. **Turn all off** can be undone for 10 seconds.
-2. Observe the change in the **Protection level** ring and status badge, then click **Reload page** in the yellow notice so the changes take effect.
-3. Reload the **Test Lab** tab. The **Fingerprint ID** now changes on every reload ("cannot be linked"), hardware values become common ones (`8 logical cores / 8 GB RAM`, a common screen size, a common GPU), and only your OS's default fonts are detected.
-4. Browse 2–3 standard websites (news sites, media sites, etc.) to evaluate browsing usability and check for any site degradation.
+3. The **What this page checked, live** feed and the toolbar badge show each fingerprint read as it happens, including reads from embedded third-party frames.
 
 ---
 
