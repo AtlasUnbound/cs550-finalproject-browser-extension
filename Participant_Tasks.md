@@ -6,13 +6,13 @@
 2. In Chrome, open **Manage Extensions**: click the **⋮** (three dots) on the top right > **Extensions** > **Manage Extensions**.
 3. Enable **Developer mode** (top right).
 4. Click **Load unpacked** (top left).
-5. Select the folder `cs550-finalproject-browser-extension`.
+5. Select the folder `cs550-finalproject-browser-extension` inside the extracter folder of the same name.
 
-The extension should now appear on the top right of your browser.
+The extension should now appear on the top right of your browser as a small blue circle.
 
 ## 2. View Your Fingerprints Without Protection
 
-1. Click the **PrintShield** icon (blue circle) on the top right of your browser, then click **Test Page**.
+1. Click the **PrintShield** icon (blue circle) on the top right of your browser, then click **Test Lab**.
 
    The purpose of this page is to show you your browser fingerprints, so you can see how they change when mitigations are applied.
 
@@ -29,7 +29,7 @@ The new fingerprint values are changed to be more common, blending you in with o
 
 ## 4. Learn About the Mitigations
 
-1. Click the **PrintShield** extension again.
+1. Click the **PrintShield** extension in the Test Lab again.
 2. Click **Learn more** on each of the fingerprint mitigations to see:
    - What sites learn
    - Why it can identify you
