@@ -103,7 +103,7 @@ https://github.com/AtlasUnbound/cs550-finalproject-browser-extension/blob/main/P
 [YOUR_NAME_OR_TEAM_NAME]
 
 **Contact Email** [REQUIRED]
-[INSERT_CONTACT_EMAIL]
+ajg0@duck.com
 
 **Support URL / Email** [RECOMMENDED]
 https://github.com/AtlasUnbound/cs550-finalproject-browser-extension/issues

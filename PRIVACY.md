@@ -35,4 +35,4 @@ If PrintShield's data practices ever change, this Privacy Policy will be updated
 If you have questions about this Privacy Policy, please open an issue at:
 https://github.com/AtlasUnbound/cs550-finalproject-browser-extension/issues
 
-Or contact the developer at: [INSERT_CONTACT_EMAIL]
+Or contact the developer at: ajg0@duck.com
